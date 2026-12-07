@@ -1,0 +1,8 @@
+{
+  "name": "FinLedger — All-in-One Finance Calculator Suite",
+  "description": "Comprehensive financial calculator workbench with 28 industry-standard calculators organized across 7 groups: Loans, Mutual Funds, Government Schemes (SSY, PPF, EPF), Fixed Income, Retirement, Tax, and Business Finance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
